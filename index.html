@@ -179,67 +179,6 @@
             z-index: 40;
         }
 
-        body[data-theme="dark"] { color: #E2E8F0; }
-        body[data-theme="dark"] .autumn-background {
-            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1507371341162-763b5e419408?ixlib=rb-4.0.3&auto=format&fit=crop&w=2560&q=80');
-        }
-        body[data-theme="dark"] .leaf { filter: brightness(0.7) drop-shadow(0 0 4px rgba(251, 191, 36, 0.2)); }
-        
-        body[data-theme="dark"] .classic-sheet { background-color: #0F172A; border-color: #1E293B; box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.8); }
-        body[data-theme="dark"] .bg-white { background-color: #1E293B !important; }
-        body[data-theme="dark"] .bg-slate-50 { background-color: #0F172A !important; }
-        body[data-theme="dark"] .bg-slate-100 { background-color: #1E293B !important; }
-        body[data-theme="dark"] .bg-slate-200 { background-color: #334155 !important; }
-        
-        /* Main Accents */
-        body[data-theme="dark"] .bg-slate-900 { background-color: #4F46E5 !important; color: #FFFFFF !important; border-color: #4338CA !important; }
-        body[data-theme="dark"] .text-slate-900, body[data-theme="dark"] .text-slate-800 { color: #F8FAFC !important; }
-        body[data-theme="dark"] .text-slate-700, body[data-theme="dark"] .text-slate-600 { color: #CBD5E1 !important; }
-        body[data-theme="dark"] .text-slate-500 { color: #94A3B8 !important; }
-        body[data-theme="dark"] .text-slate-400 { color: #64748B !important; }
-        
-        body[data-theme="dark"] .border-slate-200, body[data-theme="dark"] .border-slate-100 { border-color: #334155 !important; }
-        body[data-theme="dark"] .border-slate-300 { border-color: #475569 !important; }
-        body[data-theme="dark"] .divide-slate-200 > :not([hidden]) ~ :not([hidden]),
-        body[data-theme="dark"] .divide-slate-100 > :not([hidden]) ~ :not([hidden]) { border-color: #334155 !important; }
-        
-        /* Inputs & Form Elements */
-        body[data-theme="dark"] input, body[data-theme="dark"] select, body[data-theme="dark"] textarea { 
-            background-color: #0F172A !important; color: #F8FAFC !important; border-color: #334155 !important; 
-        }
-        body[data-theme="dark"] .drawn-checkbox { border-color: #475569; background-color: transparent !important; }
-        body[data-theme="dark"] .drawn-checkbox:checked { border-color: #4F46E5 !important; background-color: #4F46E5 !important; }
-        body[data-theme="dark"] .ring-slate-900 { --tw-ring-color: #4F46E5 !important; }
-        
-        /* Glassmorphism adjustments */
-        body[data-theme="dark"] .backdrop-blur-xl { background-color: rgba(15, 23, 42, 0.7) !important; border-color: #334155 !important; }
-        body[data-theme="dark"] .bg-gradient-to-r { background-image: linear-gradient(to right, #0F172A, transparent) !important; }
-        body[data-theme="dark"] .bg-gradient-to-l { background-image: linear-gradient(to left, #0F172A, transparent) !important; }
-        
-        /* Specific Color Accents (Emerald, Amber, Rose, etc.) */
-        body[data-theme="dark"] .bg-emerald-50, body[data-theme="dark"] .bg-emerald-100 { background-color: rgba(16, 185, 129, 0.1) !important; border-color: rgba(16, 185, 129, 0.2) !important; }
-        body[data-theme="dark"] .text-emerald-900, body[data-theme="dark"] .text-emerald-800, body[data-theme="dark"] .text-emerald-700 { color: #34D399 !important; }
-        body[data-theme="dark"] .bg-amber-50, body[data-theme="dark"] .bg-amber-100 { background-color: rgba(245, 158, 11, 0.1) !important; border-color: rgba(245, 158, 11, 0.2) !important; }
-        body[data-theme="dark"] .text-amber-950, body[data-theme="dark"] .text-amber-900, body[data-theme="dark"] .text-amber-800 { color: #FBBF24 !important; }
-        body[data-theme="dark"] .bg-rose-50, body[data-theme="dark"] .bg-rose-100 { background-color: rgba(244, 63, 94, 0.1) !important; border-color: rgba(244, 63, 94, 0.2) !important; }
-        body[data-theme="dark"] .text-rose-950, body[data-theme="dark"] .text-rose-900, body[data-theme="dark"] .text-rose-800, body[data-theme="dark"] .text-rose-600 { color: #FB7185 !important; }
-        body[data-theme="dark"] .bg-indigo-50, body[data-theme="dark"] .bg-indigo-100 { background-color: rgba(99, 102, 241, 0.1) !important; border-color: rgba(99, 102, 241, 0.2) !important; }
-        body[data-theme="dark"] .text-indigo-950, body[data-theme="dark"] .text-indigo-900, body[data-theme="dark"] .text-indigo-800, body[data-theme="dark"] .text-indigo-600 { color: #818CF8 !important; }
-        body[data-theme="dark"] .bg-teal-50, body[data-theme="dark"] .bg-teal-100 { background-color: rgba(20, 184, 166, 0.1) !important; border-color: rgba(20, 184, 166, 0.2) !important; }
-        body[data-theme="dark"] .text-teal-950, body[data-theme="dark"] .text-teal-900, body[data-theme="dark"] .text-teal-800 { color: #2DD4BF !important; }
-
-        /* The Theme Toggle Switch Component */
-        .theme-switch {
-            position: relative; width: 52px; height: 28px; background-color: #f1f5f9; border-radius: 999px;
-            cursor: pointer; transition: all 0.3s ease; box-shadow: inset 0 2px 4px rgba(0,0,0,0.1); border: 1px solid #cbd5e1;
-        }
-        body[data-theme="dark"] .theme-switch { background-color: #1e293b; border-color: #334155; box-shadow: inset 0 2px 4px rgba(0,0,0,0.5); }
-        .theme-switch-knob {
-            position: absolute; top: 1px; left: 1px; width: 24px; height: 24px; background-color: white; border-radius: 50%;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 2px 4px rgba(0,0,0,0.2);
-            display: flex; align-items: center; justify-content: center; font-size: 12px;
-        }
-        body[data-theme="dark"] .theme-switch-knob { transform: translateX(24px); background-color: #0f172a; border: 1px solid #334155; }
     </style>
 </head>
 <body class="antialiased text-classic-800 font-sans selection:bg-slate-800 selection:text-white bg-transparent">
@@ -338,6 +277,7 @@
             if (fmt === 'EEEE, MMMM do, yyyy') return `${EEEE}, ${MMMM} ${do_str}, ${yyyy}`;
             if (fmt === 'do') return do_str;
             if (fmt === 'MMM d') return `${MMM} ${d.getDate()}`;
+            if (fmt === 'MMM d, yyyy') return `${MMM} ${d.getDate()}, ${yyyy}`;
             return d.toString();
         };
 
@@ -409,20 +349,6 @@
             const [selectedDate, setSelectedDate] = useState(new Date());
             const [realTime, setRealTime] = useState(new Date());
             
-            // Theme State initialized from localStorage
-            const [theme, setTheme] = useState(() => {
-                return localStorage.getItem('classicLedgerTheme') || 'light';
-            });
-
-            // Effect to automatically apply the data-theme attribute
-            useEffect(() => {
-                localStorage.setItem('classicLedgerTheme', theme);
-                if (theme === 'dark') {
-                    document.body.setAttribute('data-theme', 'dark');
-                } else {
-                    document.body.removeAttribute('data-theme');
-                }
-            }, [theme]);
             
             useEffect(() => {
                 const timer = setInterval(() => setRealTime(new Date()), 1000);
@@ -1461,21 +1387,6 @@
                                     </button>
                                 )}
                                 
-                                <div 
-                                    className="theme-switch" 
-                                    onClick={() => {
-                                        playClickSound();
-                                        setTheme(prev => prev === 'light' ? 'dark' : 'light');
-                                    }}
-                                    title="Toggle Day/Night Theme"
-                                >
-                                    <div className="theme-switch-knob">
-                                        {theme === 'light' ? (
-                                            <i className="fas fa-sun text-amber-500"></i>
-                                        ) : (
-                                            <i className="fas fa-moon text-indigo-400"></i>
-                                        )}
-                                    </div>
                                 </div>
 
                                 {/* Gear Icon Settings Dropdown */}
